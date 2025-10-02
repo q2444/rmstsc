@@ -70,7 +70,7 @@ begin
     '计划新增功能：' + sLineBreak +
     '桌面便签，时间管理4象限。' + sLineBreak + sLineBreak +
 
-    'GitHub地址：即将发布...';
+    'GitHub地址：https://github.com/q2444/rmstsc';
 end;
 
 procedure TFormHelp.FormKeyDown(Sender: TObject; var Key: Word; Shift: TShiftState);
