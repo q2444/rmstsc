@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/10/02 15:53:54.000.170,=C:\Users\xsc\Downloads\xin\Unit1.pas</Transaction>
+    <Transaction>2025/10/02 15:59:49.000.986,C:\Users\xsc\Downloads\xin\uFrmHelp.dfm=C:\Users\xsc\Downloads\xin\Unit1.dfm</Transaction>
+    <Transaction>2025/10/02 15:59:49.000.986,C:\Users\xsc\Downloads\xin\uFrmHelp.pas=C:\Users\xsc\Downloads\xin\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

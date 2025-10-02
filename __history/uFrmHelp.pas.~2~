@@ -1,0 +1,35 @@
+unit uFrmHelp;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls;
+
+type
+  TFormHelp = class(TForm)
+    Memo1: TMemo;
+    procedure FormCreate(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FormHelp: TFormHelp;
+
+implementation
+
+{$R *.dfm}
+
+procedure TFormHelp.Create(Sender: TObject);
+begin
+    Memo1.Lines.Text :=
+    '使用说明：' + sLineBreak +
+    '1. 输入服务器信息后点击保存' + sLineBreak +
+    '2. 必须填写 IP/域名和端口号' + sLineBreak +
+    '3. Telnet/VNC 可以不填用户名';
+end;
+
+end.
