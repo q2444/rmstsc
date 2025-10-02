@@ -69,7 +69,7 @@ begin
 
     '计划新增功能：' + sLineBreak +
     '桌面便签，时间管理4象限。' + sLineBreak + sLineBreak +
-
+    'email：244451644@qq.com';
     'GitHub地址：https://github.com/q2444/rmstsc';
 end;
 
